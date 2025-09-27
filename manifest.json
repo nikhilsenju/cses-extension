@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "CSES Sorter by Solves",
+  "version": "1.0",
+  "description": "Show and sort CSES problems by number of people who solved them.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://cses.fi/*"],
+  "icons": {
+    "48": "icon48.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://cses.fi/problemset*"],
+      "js": ["content_script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
